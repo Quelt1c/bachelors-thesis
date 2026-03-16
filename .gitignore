@@ -1,0 +1,11 @@
+.env
+*.db .env
+*.db
+.env
+*.db
+*.db
+instance/
+nul
+instance/
+*.db
+__pycache__/
